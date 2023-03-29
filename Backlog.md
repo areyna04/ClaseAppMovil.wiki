@@ -1,4 +1,4 @@
-|Id|Nombre|Resumen|
+| Id | Nombre | Resumen |
 |HU01|||
 |HU02|||
 |HU03|||
