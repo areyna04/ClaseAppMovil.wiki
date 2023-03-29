@@ -1,6 +1,6 @@
 | Id | Nombre | Resumen |
 |----|--------|---------|
-|HU01|||
+|HU01|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los albumes para escoger los que mas me interesan|
 |HU02|||
 |HU03|||
 |HU04|||
