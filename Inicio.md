@@ -1,4 +1,3 @@
-# Menu
 ## Backlog de HU
 [Backlog]()
 ## Secciones de Desarrollo
