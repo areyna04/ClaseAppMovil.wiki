@@ -1,6 +1,6 @@
 ## Backlog de HU
 
-[Backlog]()
+[Backlog](https://github.com/areyna04/ClaseAppWeb/wiki/Backlog)
 
 ## Secciones de Desarrollo
 
