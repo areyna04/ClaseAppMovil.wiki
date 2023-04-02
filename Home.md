@@ -14,4 +14,7 @@
 
 ## Tablero de Desarrollo
 
-[Tablero]()
+[Tablero](https://github.com/users/areyna04/projects/3/views/1)
+
+## Acuerdos de Equipo
+[Acuerdos](https://github.com/areyna04/ClaseAppWeb/wiki/Acuerdos)
