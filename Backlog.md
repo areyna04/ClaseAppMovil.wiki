@@ -16,3 +16,7 @@
 |HU13|Crear premios|Como coleccionista quiero crear nuevos premios para poder asociarlos a los artistas|
 |HU14|Agregar un premio a un artista|Como coleccionista quiero agregar un premio a un artista para actualizar su información|
 |HU15|Agregar un álbum a un artista|Como coleccionista quiero agregar un álbum a un artista para actualizar su información|
+
+## Listado de Tareas
+
+## Diseño de UX/UI
