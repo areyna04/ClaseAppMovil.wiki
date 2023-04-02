@@ -1,3 +1,4 @@
+## Backlog de Historias de Usuario
 | Id | Nombre | Resumen |
 |----|--------|---------|
 |HU01|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los albumes para escoger los que mas me interesan|
