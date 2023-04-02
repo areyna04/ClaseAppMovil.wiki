@@ -1,6 +1,6 @@
 ## Prototipo
 
-Prototipo: [Prototipo]( https://www.figma.com/file/Ui5tmMwbaIMT1CY1ovtjwL/pages?node-id=0%3A1&t=TkabKwSrDrUca9jo-1)
+Prototipo: [Prototipo](https://www.figma.com/file/Ui5tmMwbaIMT1CY1ovtjwL/pages?node-id=0%3A1&t=qMuK7wAkXsrsOS9o-1)
 
 ## Conformacion Equipo- Contrato - Acuerdos Equipo:
 
