@@ -18,5 +18,14 @@
 |HU15|Agregar un álbum a un artista|Como coleccionista quiero agregar un álbum a un artista para actualizar su información|
 
 ## Listado de Tareas
+| Tarea| Estimación Horas |
+|--------|--------|
+| Crear Modelo en Backend update álbum. | 1 |
+| Agregar endpoint para traer actualizar un álbum. | 2 | 
+| Crear interfaz para mostrar formulario actualización de álbum. | 4 | 
+| Crear pruebas unitarias para el backend. | 3 |
+| Realizar pruebas funcionales. | 2 |    
+| Realizar despliegue y generación de APK. | 3 | 
+| Actualizar documentación - Modelos. | 3 |
 
 ## Diseño de UX/UI
