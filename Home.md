@@ -1,4 +1,4 @@
-### Integrantes
+## Integrantes
 | Nombre                        | Correo                                                            |
 | ----------------------------- | ----------------------------------------------------------------- |
 |Leonardo Wilches               |l.wilchesm@uniandes.edu.co                                         |
