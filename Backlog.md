@@ -15,7 +15,7 @@
 
 ## Listado de Tareas
 
-# HU01 Consultar catálogo de álbumes
+### HU01 Consultar catálogo de álbumes
 | Tarea| Estimación Horas |
 |--------|--------|
 | Crear Modelo en Backend update álbum. | 1 |
