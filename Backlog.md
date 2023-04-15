@@ -16,14 +16,14 @@ Para definir los puntos de historia de usuario para el backlog se utilizó la he
 ## Backlog de Historias de Usuario
 | Id | Nombre | Resumen | Puntos de HU | Responsable |
 |----|--------|---------| ----------| ---------------|
-|HU01|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los albumes para escoger los que mas me interesan| | Mario |
-|HU02|Consultar la informacion detallada de un album|Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él| | Arturo |
-|HU03|Consultar el listado de artistas|Como usuario visitante quiero ver el listado de artistas para escoger los que mas me interesan| | Leonardo | 
-|HU04|Consultar la información detallada de un artista|Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él|  Wilson | |
-|HU05|Consultar listado de coleccionistas|Como usuario visitante quiero ver el listado de coleccionistas para escoger el que mas me interese| | Mario |
-|HU07|Crear un álbum|Como coleccionista quiero agregar un álbum al listado| | Leonardo | 
-|HU08|Asociar tracks con un álbum|Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo| | Wilson |
-|HU09|Comentar un álbum|Como coleccionista quiero comentar unálbum para dar a conocer mi opinión| | Arturo |
+|HU01|Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los albumes para escoger los que mas me interesan| 3 | Mario |
+|HU02|Consultar la informacion detallada de un album|Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él| 5 | Arturo |
+|HU03|Consultar el listado de artistas|Como usuario visitante quiero ver el listado de artistas para escoger los que mas me interesan| 5 | Leonardo | 
+|HU04|Consultar la información detallada de un artista|Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él| 5  | Wilson |
+|HU05|Consultar listado de coleccionistas|Como usuario visitante quiero ver el listado de coleccionistas para escoger el que mas me interese| 5 | Mario |
+|HU07|Crear un álbum|Como coleccionista quiero agregar un álbum al listado| 5 | Leonardo | 
+|HU08|Asociar tracks con un álbum|Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo| 5 | Wilson |
+|HU09|Comentar un álbum|Como coleccionista quiero comentar unálbum para dar a conocer mi opinión| 5 | Arturo |
 
 ## Listado de Tareas por Historia de Usuario
 
