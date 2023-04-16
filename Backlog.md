@@ -6,8 +6,9 @@ Para definir los puntos de historia de usuario para el backlog se utilizó la he
 | Tarea| Estimación Horas |
 |--------|--------|
 | Crear Modelo en Backend álbum. | 1 |
-| Agregar endpoint para agregar un álbum. | 2 | 
-| Crear interfaz para mostrar formulario para creación de álbum. | 4 | 
+| Agregar endpoint para asociar información track a un álbum. | 2 | 
+| Crear interfaz en el frontEnd para mostrar botón de agregar Track. | 4 | 
+|Crear funcionalidad botón de agregar Track para asociar track a álbum. | 5|
 | Crear pruebas unitarias para el backend. | 3 |
 | Realizar pruebas funcionales. | 2 |    
 | Realizar despliegue y generación de APK. | 3 | 
