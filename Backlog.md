@@ -52,10 +52,10 @@ Para definir los puntos de historia de usuario para el backlog se utilizó la he
 ### HU03 Consultar el listado de artistas
 | Tarea| Estimación Horas |
 |--------|--------|
-| Crear Modelo en Backend update álbum. | 1 |
-| Agregar endpoint para traer actualizar un álbum. | 2 | 
-| Crear interfaz para mostrar formulario actualización de álbum. | 4 | 
-| Crear pruebas unitarias para el backend. | 3 |
+| Crear Modelo en Backend. | 1 |
+| Agregar endpoint para traer información de Artistas. | 2 | 
+| Crear interfaz para mostrar listado de Artistas. | 4 | 
+|Crear pruebas unitarias para el backend. | 3 |
 | Realizar pruebas funcionales. | 2 |    
 | Realizar despliegue y generación de APK. | 3 | 
 | Actualizar documentación - Modelos. | 3 |
@@ -63,9 +63,9 @@ Para definir los puntos de historia de usuario para el backlog se utilizó la he
 ### HU04 Consultar la información detallada de un artista
 | Tarea| Estimación Horas |
 |--------|--------|
-| Crear Modelo en Backend update álbum. | 1 |
-| Agregar endpoint para traer actualizar un álbum. | 2 | 
-| Crear interfaz para mostrar formulario actualización de álbum. | 4 | 
+| Crear-revisar Modelo en Backend. | 1 |
+| Agregar endpoint para traer información de un artista. | 2 | 
+| Crear interfaz en el frontEnd para mostrar la información. | 4 | 
 | Crear pruebas unitarias para el backend. | 3 |
 | Realizar pruebas funcionales. | 2 |    
 | Realizar despliegue y generación de APK. | 3 | 
@@ -74,9 +74,9 @@ Para definir los puntos de historia de usuario para el backlog se utilizó la he
 ### HU05 Consultar listado de coleccionistas
 | Tarea| Estimación Horas |
 |--------|--------|
-| Crear Modelo en Backend update álbum. | 1 |
-| Agregar endpoint para traer actualizar un álbum. | 2 | 
-| Crear interfaz para mostrar formulario actualización de álbum. | 4 | 
+| Crear Modelo en Backend. | 1 |
+| Agregar endpoint para traer información de Coleccionistas. | 2 | 
+| Crear interfaz para mostrar listado de Coleccionistas. | 4 | 
 | Crear pruebas unitarias para el backend. | 3 |
 | Realizar pruebas funcionales. | 2 |    
 | Realizar despliegue y generación de APK. | 3 | 
