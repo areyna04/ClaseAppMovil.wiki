@@ -12,4 +12,4 @@ Nota: Utilizar Cuenta de universidad de los Andes para ver Video:
 
 [Retrospectiva_Inception](https://uniandes-my.sharepoint.com/:v:/g/personal/mr_gomezc1_uniandes_edu_co/EaDJMTBHdkdBhHA3JOfD1YMB74zsgq_lDXGiLyAAdcR3DQ?e=yYG4xS)
 
-[Documento Retrospectiva Inception](https://uniandes-my.sharepoint.com/:p:/g/personal/mr_gomezc1_uniandes_edu_co/EVvb4NtYEgZMl22EXkl3XS4BkIweekc_2ynQwzZ3PtN_pQ?e=IGIE90)
+[Documento Retrospectiva Inception]()
