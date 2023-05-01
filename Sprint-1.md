@@ -1,4 +1,4 @@
-[Documento de Arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/a_reyna_uniandes_edu_co/EbZMTaNcyxlNg9fSo_JaGhABGF1ZO1VSsZe1zE_VCUTEPw?e=C17Nm9)
+[Documento de Arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/a_reyna_uniandes_edu_co/EZ8L7SxSwwhHiBSEmxU5uF4BVoYUzoqbCeiFKJmo65cNaQ?e=fk3ONk)
 
 [Reunion_Semana_3_Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/mr_gomezc1_uniandes_edu_co/EQSMnVn1KL5EvFtUoDil4SMBus29eNteJ320tXC_5jYyDQ?e=0k21zt)
 
