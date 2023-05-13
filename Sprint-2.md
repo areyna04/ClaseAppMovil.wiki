@@ -1,8 +1,16 @@
-## Evidencia
+## Diseño arquitectónico
 
 [Documento de Arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/mr_gomezc1_uniandes_edu_co/ERyMAjdmdtRHt_N_vrfNdrEBuuoV0WK9y5GkwreTO24eEQ?e=hc3vop)
 
+## Estrategia de Pruebas
+
 [Documento Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/mr_gomezc1_uniandes_edu_co/EV2AS33UIrhCmJdOenSFhA0B_Z9MRWjq2AAseiUPTICzow?e=Nbakcc)
+
+## Microoptimizaciones
+
+## Perfilamiento
+
+## Evidencia
 
 [Evidencia Reunion Semana 1 Sprint 2](https://uniandes-my.sharepoint.com/:v:/g/personal/a_reyna_uniandes_edu_co/Eb3k-JOp3MVHgYQYfAOkCAQBldP5rn2_cIg9nGSkakprEQ?e=1LmtEr)
 
