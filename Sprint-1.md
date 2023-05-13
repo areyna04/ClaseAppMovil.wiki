@@ -18,8 +18,6 @@
 
 [Documento Retrospectiva Sprint1](https://uniandes-my.sharepoint.com/:p:/g/personal/mr_gomezc1_uniandes_edu_co/EfW0sneKBeVCmmvZgkIFlSQBeceREqpbde3mk3rlrJEjHw?e=XEavGQ)
 
-## Grafica de velocidad
-
 ## Reflexión Estimación
 
 En esta primera iteración nos propusimos una velocidad de equipo muy alta para la habilidad en Kotlin y Android Studio que teniamos al iniciar el Sprint, enfrentamos muchas dificultades técnicas y de conocimiento individualmente y como equipo, lo que causó que no llegáramos a completar bien las historias de usuario propuestas para el sprint.
