@@ -12,7 +12,7 @@
 ## Microoptimizaciones
 [Link commit](
 ![image](https://github.com/areyna04/ClaseAppMovil/assets/7703536/d25b03ee-7833-442f-b109-13d5936f000a)
-) Donde se realizan  microoptimzaciones despues de evaluar los resultados del linter para android 
+) Donde se realizan  microptimzaciones después de evaluar los resultados del linter para android 
 
 ## Perfilamiento
 [Documento Perfilamiento](https://uniandes-my.sharepoint.com/:b:/g/personal/w_aponte_uniandes_edu_co/Ech3kif5BTdIgINiShq7JusBySV5lMEweUVSXXNSANKKwA?e=H6R3Ik)
