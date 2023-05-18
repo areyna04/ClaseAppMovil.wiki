@@ -28,6 +28,6 @@ Actualizar
 
 ## Evidencia
 
-[Evidencia Reunion Semana 1 Sprint 2]()
+[Evidencia Reunión Semana 1 Sprint 2](https://uniandes-my.sharepoint.com/:v:/g/personal/mr_gomezc1_uniandes_edu_co/EVaYuBltx5lLk_0j_2A0LewB1vWZQwdOlJRz9sg5-nCBRQ?e=yHFp3X)
 
-[Evidencia Reunion Semana 2 Sprint 2]()
+[Evidencia Reunión Semana 2 Sprint 2]()
