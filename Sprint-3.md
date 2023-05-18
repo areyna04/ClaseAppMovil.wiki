@@ -1,6 +1,7 @@
 ## Diseño arquitectónico
 
 [Documento de Arquitectura]()
+
 Actualizar
 
 ## Estrategia de Pruebas
@@ -16,7 +17,7 @@ Actualizar
 
 ## Microoptimizaciones
 
-![Link commit]()
+[Link commit]()
 
  Actualizar
 
