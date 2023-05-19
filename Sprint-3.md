@@ -1,8 +1,6 @@
 ## Diseño arquitectónico
 
-[Documento de Arquitectura]()
-
-Actualizar
+[Documento de Arquitectura](https://uniandes-my.sharepoint.com/:b:/g/personal/a_reyna_uniandes_edu_co/EUeP8axfUfROj2ZtDxHyQBYBWmLpWuA3HIvHu72FK5RSHw?e=Fsputu)
 
 ## Estrategia de Pruebas
 
