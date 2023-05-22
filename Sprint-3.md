@@ -4,12 +4,12 @@
 
 ## Estrategia de Pruebas
 
-[Documento Estrategia de Pruebas]()
+[Documento Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/w_aponte_uniandes_edu_co/EZGD23B0KR5HpNQXLhKpp2wBPbFymGw_LU-HzvCr05lmyA?e=hgbRHY)
 
 Actualizar
 
 ## Apk Vinilos
-[Archivo APK]()
+[Archivo APK](https://uniandes-my.sharepoint.com/:u:/g/personal/w_aponte_uniandes_edu_co/EbPmr0LPK3lLiEDUUeyMJOQB1gZN1aU9fRtmlTV5ckk8gg?e=rDDJSk)
 
 Actualizar
 
