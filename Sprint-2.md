@@ -9,6 +9,10 @@
 ## Retrospectiva Sprint 2
 [Retrospectiva Sprint 2](https://uniandes-my.sharepoint.com/:v:/g/personal/mr_gomezc1_uniandes_edu_co/EX755DeZ46VNk4hXzlSWDQMB5I1aeuK6HDS9fBQysIxcJg?e=VwlrZH)
 
+## Bourn Down Chart Proyecto:
+
+![Sprint2BournDownChart](https://github.com/areyna04/ClaseAppMovil/assets/111325464/1f9cfa78-c468-4f54-b7cb-af917de4af5c)
+
 ## Apk Vinilos
 [Archivo APK](https://uniandes-my.sharepoint.com/:u:/g/personal/w_aponte_uniandes_edu_co/EUMMYFeXAghOsCRDVlmeaakBDTeW5w9RxFQjz6JCLdY07g?e=0c2mzc)
 
