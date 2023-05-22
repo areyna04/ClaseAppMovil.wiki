@@ -6,6 +6,8 @@
 
 [Documento Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/mr_gomezc1_uniandes_edu_co/EV2AS33UIrhCmJdOenSFhA0B_Z9MRWjq2AAseiUPTICzow?e=Nbakcc)
 
+[Retrospectiva Sprint 2](https://uniandes-my.sharepoint.com/:v:/g/personal/mr_gomezc1_uniandes_edu_co/EX755DeZ46VNk4hXzlSWDQMB5I1aeuK6HDS9fBQysIxcJg?e=VwlrZH)
+
 ## Apk Vinilos
 [Archivo APK](https://uniandes-my.sharepoint.com/:u:/g/personal/w_aponte_uniandes_edu_co/EUMMYFeXAghOsCRDVlmeaakBDTeW5w9RxFQjz6JCLdY07g?e=0c2mzc)
 
