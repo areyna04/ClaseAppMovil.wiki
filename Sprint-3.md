@@ -11,7 +11,8 @@
 
 ## Bourn Down Chart Proyecto:
 
-![Sprint2BournDownChart](https://github.com/areyna04/ClaseAppMovil/assets/111325464/1f9cfa78-c468-4f54-b7cb-af917de4af5c)
+![borwnDownChartSprint3Fin](https://github.com/areyna04/ClaseAppMovil/assets/111325464/acb7106e-8a70-421d-b237-389d758483e3)
+
 
 ## Microoptimizaciones
 
