@@ -46,14 +46,14 @@ Se procedió a actualizar las respectivas versiones de las dependencias.
 
 ## Buenas Prácticas para uso de memoria y evitar ANR
 
-Patrones MVVM y Repository
-En el proyecto se implemento con éxito el patrón MVVM (Modelo-Vista-Vista Modelo) y adicionalemnte se utilizaron componentes Repository para mejorar la calidad y la estructura de nuestro código.
+#Patrones MVVM y Repository
+En el proyecto se implemento con éxito el patrón MVVM (Modelo-Vista-Vista Modelo) y adicionalmente se utilizaron componentes Repository para mejorar la calidad y la estructura de nuestro código.
 La adopción del patrón MVVM nos ha permitido separar claramente las responsabilidades y mejorar la modularidad de en la aplicación. El modelo, que maneja los datos y la lógica subyacente, la vista, que muestra los datos y recibe las interacciones del usuario, y los componentes ViewModel, actúan como intermediarios entre el modelo y la vista. Esta separación ha facilitado el mantenimiento y la escalabilidad del código a largo plazo.
 Durante la implementación del patrón MVVM, seguimos estrictamente las buenas prácticas recomendadas. Nuestro modelo no tiene conocimiento de la vista o el ViewModel, y la vista no contiene lógica de negocio ni accede directamente a los datos. 
 Gestionar la comunicación entre los componentes del MVVM ha sido crucial para el éxito de nuestro proyecto. Utilizamos enlaces de datos (data binding) para mantener la vista actualizada cuando cambian los datos en el ViewModel. Esto ha mejorado la fluidez de la aplicación y ha proporcionado una experiencia de usuario más intuitiva.
 Con el uso del patron Repository se facilita el acceso a los datos. Los componentes Repository actúan como una capa de abstracción que proporciona una interfaz común para acceder a los datos, independientemente de su origen. Hemos definido interfaces claras para el Repository y sus métodos, lo que ha facilitado la sustitución de implementaciones y la realización de pruebas unitarias. Al mantener el Repository enfocado en la obtención y almacenamiento de datos, hemos mejorado la estructura de nuestro código y facilitado la gestión de las fuentes de datos.
 
-Caching
+#Caching
 Se incorporaron las bibliotecas Volley y Picasso, y hemos aprovechado sus capacidades de caching para mejorar la eficiencia y el rendimiento de nuestra aplicación.
 Al utilizar la biblioteca Volley, hemos podido aprovechar su sistema de caching integrado. Esta característica nos ha permitido almacenar en caché las respuestas de las solicitudes de red, lo que resulta en una mejora significativa en el tiempo de respuesta de la aplicación. Cuando se realizan solicitudes de red posteriores a la misma URL, Volley verifica automáticamente si la respuesta está almacenada en caché y la devuelve en lugar de realizar una nueva solicitud al servidor. Esto reduce la carga en el servidor y acelera la carga de datos en la aplicación, lo que se traduce en una mejor experiencia del usuario.
 Además, Volley ofrece flexibilidad en el manejo del caching. Podemos especificar la duración del tiempo de vida de la caché para cada solicitud, lo que nos permite controlar cuánto tiempo se mantiene en caché una respuesta. También podemos invalidar la caché manualmente si detectamos que los datos han cambiado o si deseamos forzar una actualización. Esto brinda un mayor control de los datos y permite garantizar que los usuarios siempre tengan acceso a la información más actualizada.
