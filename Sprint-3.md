@@ -44,7 +44,7 @@ Warning: Obsolete Gradle Dependency
 
 Se procedió a actualizar las respectivas versiones de las dependencias.
 
-## Buenas Practicas para uso de memoria y evitrar ANR
+## Buenas Prácticas para uso de memoria y evitar ANR
 
 Patrones MVVM y Repository
 En el proyecto se implemento con éxito el patrón MVVM (Modelo-Vista-Vista Modelo) y adicionalemnte se utilizaron componentes Repository para mejorar la calidad y la estructura de nuestro código.
