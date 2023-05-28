@@ -16,9 +16,49 @@
 
 ## Microoptimizaciones
 
-[Link commit]()
+Proceso:
+Se uso el linter incluido en Android estudio 
 
- Actualizar
+Inspect Code
+
+![image](https://github.com/areyna04/ClaseAppMovil/assets/111167445/1f03d54d-a7ac-41d8-9a62-898cf1158a46)
+ 
+Este análisis genero los siguientes resultados :
+ 
+![image](https://github.com/areyna04/ClaseAppMovil/assets/111167445/a9150413-2338-4971-8f49-c4b471fd1d00)
+
+Estos resultados se pueden clasificar en diferentes grados severidad que son +
+
+![image](https://github.com/areyna04/ClaseAppMovil/assets/111167445/8a999fca-f6de-4d28-9cef-5df5f0996fad)
+
+De estos se tomaron para este proceso de micro optimizaciones los issues de tipo error y alguna advertencia.
+ 
+Error: onClick method does not exist
+
+![image](https://github.com/areyna04/ClaseAppMovil/assets/111167445/b6ec2513-2139-42b2-a051-6643bfdf9b20)
+
+Se reviso y este botón no requería método click, se procedió a eliminar dicho método.
+Warning: Obsolete Gradle Dependency
+ 
+![image](https://github.com/areyna04/ClaseAppMovil/assets/111167445/1a632905-fb78-4e3a-ae34-efcb990184ca)
+
+Se procedió a actualizar las respectivas versiones de las dependencias.
+
+## Buenas Practicas para uso de memoria y evitrar ANR
+
+Patrones MVVM y Repository
+En el proyecto se implemento con éxito el patrón MVVM (Modelo-Vista-Vista Modelo) y adicionalemnte se utilizaron componentes Repository para mejorar la calidad y la estructura de nuestro código.
+La adopción del patrón MVVM nos ha permitido separar claramente las responsabilidades y mejorar la modularidad de en la aplicación. El modelo, que maneja los datos y la lógica subyacente, la vista, que muestra los datos y recibe las interacciones del usuario, y los componentes ViewModel, actúan como intermediarios entre el modelo y la vista. Esta separación ha facilitado el mantenimiento y la escalabilidad del código a largo plazo.
+Durante la implementación del patrón MVVM, seguimos estrictamente las buenas prácticas recomendadas. Nuestro modelo no tiene conocimiento de la vista o el ViewModel, y la vista no contiene lógica de negocio ni accede directamente a los datos. 
+Gestionar la comunicación entre los componentes del MVVM ha sido crucial para el éxito de nuestro proyecto. Utilizamos enlaces de datos (data binding) para mantener la vista actualizada cuando cambian los datos en el ViewModel. Esto ha mejorado la fluidez de la aplicación y ha proporcionado una experiencia de usuario más intuitiva.
+Con el uso del patron Repository se facilita el acceso a los datos. Los componentes Repository actúan como una capa de abstracción que proporciona una interfaz común para acceder a los datos, independientemente de su origen. Hemos definido interfaces claras para el Repository y sus métodos, lo que ha facilitado la sustitución de implementaciones y la realización de pruebas unitarias. Al mantener el Repository enfocado en la obtención y almacenamiento de datos, hemos mejorado la estructura de nuestro código y facilitado la gestión de las fuentes de datos.
+
+Caching
+Se incorporaron las bibliotecas Volley y Picasso, y hemos aprovechado sus capacidades de caching para mejorar la eficiencia y el rendimiento de nuestra aplicación.
+Al utilizar la biblioteca Volley, hemos podido aprovechar su sistema de caching integrado. Esta característica nos ha permitido almacenar en caché las respuestas de las solicitudes de red, lo que resulta en una mejora significativa en el tiempo de respuesta de la aplicación. Cuando se realizan solicitudes de red posteriores a la misma URL, Volley verifica automáticamente si la respuesta está almacenada en caché y la devuelve en lugar de realizar una nueva solicitud al servidor. Esto reduce la carga en el servidor y acelera la carga de datos en la aplicación, lo que se traduce en una mejor experiencia del usuario.
+Además, Volley ofrece flexibilidad en el manejo del caching. Podemos especificar la duración del tiempo de vida de la caché para cada solicitud, lo que nos permite controlar cuánto tiempo se mantiene en caché una respuesta. También podemos invalidar la caché manualmente si detectamos que los datos han cambiado o si deseamos forzar una actualización. Esto brinda un mayor control de los datos y permite garantizar que los usuarios siempre tengan acceso a la información más actualizada.
+Por otro lado, al utilizar la biblioteca Picasso para la carga y la manipulación de imágenes, también podemos aprovechar su sistema de caching. Picasso almacena automáticamente las imágenes descargadas en caché, lo que permite un acceso rápido y eficiente a las mismas en futuras visualizaciones. Si una imagen se solicita nuevamente en diferentes partes de la aplicación, Picasso la recupera de la caché en lugar de volver a descargarla, lo que ahorra ancho de banda y mejora el rendimiento de la aplicación. Además, Picasso también permite personalizar las políticas de caching, como establecer un tiempo de vida máximo para las imágenes en caché o invalidar la caché manualmente cuando sea necesario.
+
 
 ## Disponibilidad
 
