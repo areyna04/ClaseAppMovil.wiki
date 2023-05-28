@@ -9,7 +9,7 @@
 ## Apk Vinilos
 [Archivo APK](https://uniandes-my.sharepoint.com/:u:/g/personal/a_reyna_uniandes_edu_co/EaZBzQVUYflOst7gVc54y5YBmDEIHn8xa03zOz9WqGV6ZA?e=y6pepL)
 
-## Bourn Down Chart Proyecto:
+## Burndown Chart Proyecto:
 
 ![borwnDownChartSprint3Fin](https://github.com/areyna04/ClaseAppMovil/assets/111325464/acb7106e-8a70-421d-b237-389d758483e3)
 
