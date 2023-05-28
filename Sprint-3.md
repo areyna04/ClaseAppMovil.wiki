@@ -4,7 +4,7 @@
 
 ## Estrategia de Pruebas
 
-[Documento Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/w_aponte_uniandes_edu_co/EZGD23B0KR5HpNQXLhKpp2wBPbFymGw_LU-HzvCr05lmyA?e=hgbRHY)
+[Documento Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/a_reyna_uniandes_edu_co/EXIdEF-O-KhLrmLWZWVCWggBt5C7OK0CvLkNl0TRt8nwcw?e=c4FYba)
 
 ## Apk Vinilos
 [Archivo APK](https://uniandes-my.sharepoint.com/:u:/g/personal/a_reyna_uniandes_edu_co/EaZBzQVUYflOst7gVc54y5YBmDEIHn8xa03zOz9WqGV6ZA?e=y6pepL)
